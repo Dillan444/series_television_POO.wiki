@@ -27,4 +27,4 @@ https://app.genmymodel.com/api/projects/_RfxJ4PvzEe2JlLbgf0QSMg/diagrams/_RfxJ4_
 > Tiene los atributos `precio, tipo` e incluye de `Plataforma` de uno a muchos
 
 * `SeriesDeTelevision`
-No tiene atributos propios, funciona como base de datos para almacenar y manipular las demas clases mediante metodos y se relaciona con `Serie, Persona, Categoria, Plataforma` con un cardinalidad de muchos a muchos
+> No tiene atributos propios, funciona como base de datos para almacenar y manipular las demas clases mediante metodos y se relaciona con `Serie, Persona, Categoria, Plataforma` con un cardinalidad de muchos a muchos
